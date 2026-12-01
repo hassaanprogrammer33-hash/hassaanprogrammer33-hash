@@ -44,7 +44,7 @@ Passionate about crafting digital experiences with cod
 ### 🚀 My Projects
 
 
-- 🎨 **Live Color Generator** – Generates random colors and allows users to explore, select, and copy their desired colors, solving the difficulty of finding suitable colors for design projects.
+- 🎨 **Live Color Generator(React.js,three.js)** – Generates random colors and allows users to explore, select, and copy their desired colors, solving the difficulty of finding suitable colors for design projects.
 
 - ✅ **To-Do List App (React)** – Helps users organize daily tasks, manage activities, and keep track of pending work by adding, updating, and deleting tasks.
 
