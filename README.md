@@ -15,13 +15,13 @@ Passionate about crafting digital experiences with code.
 
 </div>
 
----
 
-<div align="center">
+
+<div align="left">
 
 ### 🌐 Connect With Me
 
-<p>
+<p align="center">
   <a href="https://www.linkedin.com/in/muhammad-hassaan2026" target="_blank">
     <img src="https://img.icons8.com/color/48/linkedin.png" width="40" height="40" alt="LinkedIn"/>
   </a>
@@ -36,9 +36,9 @@ Passionate about crafting digital experiences with code.
   </a>
 </p>
 
-### 🛠️ Languages and Technologies
+### 🛠️ Technologies I Use
 
-<p>
+<p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" height="45" alt="HTML5"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45" height="45" alt="CSS3"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript"/>
@@ -64,5 +64,32 @@ Passionate about crafting digital experiences with code.
 ---
 
 ### 🚀 My Projects
+
+- 🎨 **Live Color Generator (React.js)** – Generates random colors and allows users to explore, select, and copy their desired colors.
+
+- ✅ **To-Do List App (React)** – A task management application that allows users to add, update, and delete daily tasks.
+
+- 🏫 **School Management System (PHP & MySQL)** – Manages students, teachers, classes, subjects, and assignments through dedicated dashboards.
+
+- 🎵 **Music Streaming App (JavaScript)** – An interactive music player with playback controls, volume adjustment, and song navigation.
+
+- 💰 **Expense Tracker (JavaScript)** – Records daily expenses, organizes transactions, and helps monitor spending.
+
+- 🐦 **Twitter UI Clone (Tailwind CSS)** – A responsive Twitter-inspired user interface built with Tailwind CSS.
+
+---
+
+### ⚡ My Goal
+
+My goal is to become a valuable personality who creates value for society. I believe that before helping others grow, I must first improve myself.
+
+I am committed to continuous learning, building real-world projects, improving my communication skills, and growing as a developer every day.
+
+In this AI era, I particularly focus on four essential skills: problem-solving, critical thinking, communication, and reasoning with research.
+
+---
+
+⭐ **Thanks for visiting my profile!**
+
 
 
