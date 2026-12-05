@@ -40,6 +40,7 @@ Passionate about crafting digital experiences with code.
 
 
 
+
 <p align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45" height="45" alt="HTML"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45" height="45" alt="CSS"/>
@@ -54,9 +55,10 @@ Passionate about crafting digital experiences with code.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45" height="45" alt="MySQL"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" width="45" height="45" alt="Laravel"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original.svg" width="45" height="45" alt="Three.js"/>
-  <img src="https://camo.githubusercontent.com/efa64269fd48082…3746d616e2f676574706f73746d616e2d69636f6e2e737667" width="45" height="45" alt="Three.js"/>
- <img src="https://cdn.simpleicons.org/react/61DAFB" width="45" height="45" alt="React Components"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="45" height="45" alt="Postman"/>
+  <img src="https://cdn.simpleicons.org/react/61DAFB" width="45" height="45" alt="React Components"/>
 </p>
+
 
 
 </div>
