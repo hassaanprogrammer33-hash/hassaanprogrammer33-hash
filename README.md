@@ -54,8 +54,7 @@ Passionate about crafting digital experiences with code.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45" height="45" alt="MySQL"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" width="45" height="45" alt="Laravel"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original.svg" width="45" height="45" alt="Three.js"/>
-  <img src="https://cdn.simpleicons.org/values/512BD4" width="45" height="45" alt="Values.js"/>
-  <img src="https://cdn.simpleicons.org/react/61DAFB" width="45" height="45" alt="React Components"/>
+	https://camo.githubusercontent.com/efa64269fd48082…3746d616e2f676574706f73746d616e2d69636f6e2e737667  <img src="https://cdn.simpleicons.org/react/61DAFB" width="45" height="45" alt="React Components"/>
 </p>
 
 
