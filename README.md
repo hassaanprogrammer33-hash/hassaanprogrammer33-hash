@@ -21,7 +21,7 @@ Passionate about crafting digital experiences with code.
 
 ### 🌐 Connect With Me
 
-<p align="center">
+<p align="left">
   <a href="https://www.linkedin.com/in/muhammad-hassaan2026" target="_blank">
     <img src="https://img.icons8.com/color/48/linkedin.png" width="40" height="40" alt="LinkedIn"/>
   </a>
