@@ -11,7 +11,7 @@ Passionate about crafting digital experiences with code.
 
 💡 Ask me about: React, Node.js, Express.js, PHP, Laravel, Bootstrap, Tailwind
 
-📧 Reach me at: hassaanprogrammer33@gmail.com
+📧 Reach me at: <span>hassaanprogrammer33@gmail.com</span>
 
 </div>
 
